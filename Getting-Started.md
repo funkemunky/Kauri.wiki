@@ -1,7 +1,7 @@
 # Installation
 **1.** Download Kauri Anticheat. You may download from:
 * Release Builds on [Spigot](https://www.spigotmc.org/resources/kauri-anticheat-best-in-class-performance-destroy-cheaters-1-7-10-1-18-1.101667/)
-* Latest Alpha Builds on [GitHub](https://bit.ly/kauri-latest-artifacts)
+* Latest Alpha Build from [GitHub]https://nightly.link/funkemunky/Kauri/workflows/maven/master/Kauri%20with%20Detections.zip)
 
 **2.** Download the latest version of Atlas on [Spigot](https://www.spigotmc.org/resources/atlas-custom-packet-listening-numerous-utils-block-boundingboxes.66845/) [Note: The Spigot download link will redirect you to Atlas's GitHub Page]
 
