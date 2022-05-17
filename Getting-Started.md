@@ -24,7 +24,7 @@ If you run BungeeCord, make sure to download AtlasBungee as well from the same [
 * Schematica's Printer Function
 * ServerSleeper
 * ImmanitySpigot
-* ViaRewind ([Download this patched ViaRewind to allow compatibility with Kauri](https://1drv.ms/u/s!Ari8yToKv6NRiZVtfGmBHX6TFWmf6Q?e=Saj6h2))
+* ViaRewind ([Download this patched ViaRewind to allow compatibility with Kauri](https://1drv.ms/u/s!Ari8yToKv6NRiZ4H_AHbtzywIz7rMA?e=bHZUb6))
 
 ## Lunar Client Integration
 If you want to be able to integrate with Lunar Client, please download the [Official Lunar Client API](https://github.com/LunarClient/BukkitAPI/releases), download the "bukkitapi.jar", and drag that file into your "plugins" folder.
